@@ -36,7 +36,7 @@ VOID CALLBACK ColorThread(PVOID /*lpParam*/, BOOLEAN /*TimerOrWaitFired*/)
   Info.AdvControl(&MainGuid, ACTL_SYNCHRO, 0, nullptr);
 }
 
-void FarEditorSet::menuConfigure()
+void FarEditorSet::menuConfigure(bool call_from_editor)
 {
   struct FarMenuItem shMenu[5] = {};
   shMenu[0].Text = GetMsg(mMainSettings);
@@ -60,7 +60,7 @@ void FarEditorSet::menuConfigure()
         configure();
         break;
       case 1:
-        configureHrc(true);
+        configureHrc(call_from_editor);
         break;
       case 2:
         configureLogging();
@@ -177,7 +177,7 @@ void FarEditorSet::execMenuAction(MENU_ACTION action, FarEditor* editor)
         ReloadBase();
         break;
       case MENU_ACTION::CONFIGURE:
-        menuConfigure();
+        menuConfigure(true);
         break;
       default:
         break;
@@ -1357,10 +1357,10 @@ void* FarEditorSet::execMacro(FARMACROAREA area, OpenMacroInfo* params)
 
 void* FarEditorSet::macroSettings(FARMACROAREA area, const OpenMacroInfo* params)
 {
-  (void) area;
+  bool from_editor = area == MACROAREA_EDITOR;
 
   if (params->Count == 1) {
-    menuConfigure();
+    menuConfigure(from_editor);
     return INVALID_HANDLE_VALUE;
   }
 
@@ -1373,7 +1373,7 @@ void* FarEditorSet::macroSettings(FARMACROAREA area, const OpenMacroInfo* params
     return configure() ? INVALID_HANDLE_VALUE : nullptr;
   }
   if (UStr::caseCompare("Menu", command) == 0) {
-    menuConfigure();
+    menuConfigure(from_editor);
     return INVALID_HANDLE_VALUE;
   }
   if (UStr::caseCompare("Log", command) == 0) {

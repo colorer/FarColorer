@@ -123,7 +123,7 @@ class FarEditorSet
   /** Shows editor actions menu */
   void openMenu();
 
-  void menuConfigure();
+  void menuConfigure(bool call_from_editor);
   /** Shows plugin's configuration dialog */
   bool configure();
   /** Views current file with internal viewer */
