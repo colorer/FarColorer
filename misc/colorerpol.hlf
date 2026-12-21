@@ -1,4 +1,4 @@
-﻿.Language=Polish,Polish (Polski)
+.Language=Polish,Polish (Polski)
 .PluginContents=FarColorer
 
 @contents
@@ -12,8 +12,8 @@ $ # FarColorer#
     ~Menu wtyczki~@menu@
 
     ~Używanie wtyczki w makrach~@MacroCallPlugin@
-      ~Funkcje makropoleceń~@MacroCall@
-      ~GUID'y wtyczek~@PluginGuids
+    ~Funkcje makropoleceń~@MacroCall@
+    ~GUID'y wtyczek~@PluginGuids
 
     ~O autorach~@author@
 
@@ -50,8 +50,8 @@ zawierającymi schematy użytkownika. Jeżeli podany jest folder, to przetwarzan
   #Pliki stylów kolorów użytkownika#
      Pełna ścieżka do pliku ustawień stylów kolorów użytkownika.
 
-  #Custom schemas settings file (hrcsettings)#
-     The full path to the file with custom schema settings
+  #Folder ustawień pliku schematów (hrcsettings)#
+     Pełna ścieżka do pliku ustawień schematów
 
   #Styl koloru#
      Wybór stylu koloru, jaki będzie użyty do kolorowania tekstu. Wybór nie ma znaczenia jeżeli

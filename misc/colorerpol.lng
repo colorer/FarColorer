@@ -1,4 +1,4 @@
-﻿.Language=Polish,Polish (Polski)
+.Language=Polish,Polish (Polski)
 
 "FarColorer"
 
@@ -42,9 +42,9 @@
 "Odświeżanie biblioteki schematów..."
 "OK"
 "Zmień tło &edytora"
-"Custo&m color styles folder (hrd)"
-"Custom schemas &folder (hrc)"
-"Custom schemas settin&gs file (hrcsettings)"
+"Folder stylów kolorów &użytkownika (hrd)"
+"Folder schematów uż&ytkownika (hrc)"
+"Folder ustaw&ień pliku schematów (hrcsettings)"
 "Ustawienia &schematów"
 "Ustawienia schematu"
 "Schem.:"
